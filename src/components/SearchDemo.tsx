@@ -24,11 +24,11 @@ export const SearchDemo = () => {
 
     let res: any[] = [];
     switch (type) {
-      case 'all': res = searchAllFields(val, lvl); break;
-      case 'province': res = searchByProvince(val, lvl); break;
-      case 'district': res = searchByDistrict(val, lvl); break;
-      case 'subDistrict': res = searchBySubDistrict(val, lvl); break;
-      case 'zipcode': res = searchByZipcode(val, lvl); break;
+      case 'all': res = searchAllFields(val, lvl as any); break;
+      case 'province': res = searchByProvince(val, lvl as any); break;
+      case 'district': res = searchByDistrict(val, lvl as any); break;
+      case 'subDistrict': res = searchBySubDistrict(val, lvl as any); break;
+      case 'zipcode': res = searchByZipcode(val, lvl as any); break;
     }
     setResults(res.slice(0, 10)); // Limit to 10 for demo
   };

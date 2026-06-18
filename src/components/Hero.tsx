@@ -12,7 +12,7 @@ export const Hero = () => {
         <a href="#search" className="btn btn-primary">
           Try Interactive Demo
         </a>
-        <a href="https://github.com/KriZad/thai-address-package" target="_blank" rel="noopener noreferrer" className="btn" style={{ backgroundColor: "var(--glass-bg)", border: "1px solid var(--glass-border)", color: "var(--text-main)" }}>
+        <a href="https://github.com/KriZad/thai-address-helper-package" target="_blank" rel="noopener noreferrer" className="btn" style={{ backgroundColor: "var(--glass-bg)", border: "1px solid var(--glass-border)", color: "var(--text-main)" }}>
           View Documentation
         </a>
       </div>

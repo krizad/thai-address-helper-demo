@@ -1,6 +1,6 @@
 import { useState } from 'react';
-import { cascadeFromZipcode, formatToDropdownOptions } from '@krizad/thai-location-kit';
-import type { ThaiAddress } from '@krizad/thai-location-kit';
+import { cascadeFromZipcode, formatToDropdownOptions } from '@krizad/thai-address-helper';
+import type { ThaiAddress } from '@krizad/thai-address-helper';
 import { CodeBlock } from './CodeBlock';
 
 export const ReverseLookupDemo = () => {

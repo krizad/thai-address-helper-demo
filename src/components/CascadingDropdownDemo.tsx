@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react';
-import { getDropdownList, getZipcodeByHierarchy } from '@krizad/thai-location-kit';
+import { getDropdownList, getZipcodeByHierarchy } from '@krizad/thai-address-helper';
 import { CodeBlock } from './CodeBlock';
 
 export const CascadingDropdownDemo = () => {
@@ -53,7 +53,7 @@ export const CascadingDropdownDemo = () => {
     }
   };
 
-  const codeSnippet = `import { getDropdownList, getZipcodeByHierarchy } from '@krizad/thai-location-kit';
+  const codeSnippet = `import { getDropdownList, getZipcodeByHierarchy } from '@krizad/thai-address-helper';
 
 // 1. Load provinces on mount
 const provinces = getDropdownList('province');

@@ -1,6 +1,6 @@
 import { useState } from 'react';
-import { searchAllFields, searchByProvince, searchByDistrict, searchBySubDistrict, searchByZipcode } from '@krizad/thai-location-kit';
-import type { SearchLevel } from '@krizad/thai-location-kit';
+import { searchAllFields, searchByProvince, searchByDistrict, searchBySubDistrict, searchByZipcode } from '@krizad/thai-address-helper';
+import type { SearchLevel } from '@krizad/thai-address-helper';
 import { CodeBlock } from './CodeBlock';
 import { Search } from 'lucide-react';
 
@@ -38,7 +38,7 @@ export const SearchDemo = () => {
     searchType === 'province' ? 'searchByProvince' :
     searchType === 'district' ? 'searchByDistrict' :
     searchType === 'subDistrict' ? 'searchBySubDistrict' : 'searchByZipcode'
-  } } from '@krizad/thai-location-kit';
+  } } from '@krizad/thai-address-helper';
 
 const results = ${
     searchType === 'all' ? 'searchAllFields' :

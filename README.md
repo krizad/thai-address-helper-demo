@@ -1,6 +1,6 @@
 # Thai Address Demo
 
-This is a demonstration application for the [@krizad/thai-location-kit](https://github.com/KriZad/thai-address-package) package. 
+This is a demonstration application for the [@krizad/thai-address-helper](https://github.com/KriZad/thai-address-helper-package) package. 
 It showcases various features of the package, including searching, cascading dropdowns, and reverse lookups for Thai addresses.
 
 ## Features

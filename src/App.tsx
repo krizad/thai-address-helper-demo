@@ -19,10 +19,10 @@ function App() {
         
         <footer style={{ textAlign: 'center', padding: '2rem', color: 'var(--text-muted)', fontSize: '0.9rem' }}>
           <div>
-            Built with Vite, React, and Vanilla CSS. Data powered by <a href="https://github.com/KriZad/thai-address-package" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--primary)', textDecoration: 'none', fontWeight: 600 }}>@krizad/thai-location-kit</a>.
+            Built with Vite, React, and Vanilla CSS. Data powered by <a href="https://github.com/KriZad/thai-address-helper-package" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--primary)', textDecoration: 'none', fontWeight: 600 }}>@krizad/thai-address-helper</a>.
           </div>
           <div style={{ marginTop: '0.5rem' }}>
-            <a href="https://github.com/KriZad/thai-address-demo" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--text-muted)', textDecoration: 'underline' }}>View Demo Source Code</a>
+            <a href="https://github.com/KriZad/thai-address-helper-demo" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--text-muted)', textDecoration: 'underline' }}>View Demo Source Code</a>
           </div>
         </footer>
       </div>

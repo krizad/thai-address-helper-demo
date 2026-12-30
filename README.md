@@ -1,3 +1,6 @@
+> [!WARNING]
+> **This repository is archived.** It has been merged into [krizad/thai-address-helper-package](https://github.com/krizad/thai-address-helper-package). Please use the new repository for updates and issues.
+
 # Thai Address Demo
 
 This is a demonstration application for the [@krizad/thai-address-helper](https://github.com/KriZad/thai-address-helper-package) package. 
